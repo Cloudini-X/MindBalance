@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MindBalance - SDG 3 Tracker</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+  <div class="container">
+    <h1>MindBalance 🧠✨</h1>
+    <p class="subtitle">UN SDG 3: Good Health & Well-being</p>
+    <hr>
+    <p>Rate your current mental well-being and stress management today:</p>
+    <p><small>(1 = Extremely Stressed, 10 = Perfectly Balanced)</small></p>
+
+    <form action="/analyze" method="POST">
+      <input type="number" name="user_score" min="1" max="10" placeholder="Enter 1-10" required>
+      <button type="submit">Analyze My Well-being</button>
+    </form>
+  </div>
+</body>
+
+</html>
